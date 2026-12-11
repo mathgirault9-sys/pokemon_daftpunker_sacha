@@ -496,12 +496,11 @@ SITES = [
         base_url="https://www.arakemon.com",
     )),
     ("pikaboutique", "Pika-Boutique", fetch_pikaboutique),
-    ("destocktcg", "DestockTCG", fetch_destocktcg),
     ("undeuxtroisjeux", "Un Deux Trois Jeux", fetch_undeuxtroisjeux),
 ]
 
 # Sites dont on suit aussi l'etat (precommande / reassort / disponible)
-STATUS_TRACKED_SITES = {"destocktcg"}
+STATUS_TRACKED_SITES = set()
 
 
 def load_state():
